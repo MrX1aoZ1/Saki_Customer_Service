@@ -1,13 +1,13 @@
 {
-  "type": "service_account",
-  "project_id": "vivid-willow-456507-p7",
-  "private_key_id": "fb8b68f7e85753cd206c943e9c9b9a5471ba348f",
+  "type": "Please fill in the below information before use",
+  "project_id": "",
+  "private_key_id": "",
   "private_key": "",
-  "client_email": "texttospeech@vivid-willow-456507-p7.iam.gserviceaccount.com",
-  "client_id": "110915089182338378029",
-  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
-  "token_uri": "https://oauth2.googleapis.com/token",
-  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
-  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/texttospeech%40vivid-willow-456507-p7.iam.gserviceaccount.com",
-  "universe_domain": "googleapis.com"
+  "client_email": "",
+  "client_id": "",
+  "auth_uri": "",
+  "token_uri": "",
+  "auth_provider_x509_cert_url": "",
+  "client_x509_cert_url": "",
+  "universe_domain": ""
 }
